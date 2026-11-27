@@ -135,9 +135,13 @@ else:
 ## PING SERVER AND CLIENT:
 <img width="1917" height="1198" alt="image" src="https://github.com/user-attachments/assets/70db89e5-dd6e-4238-92cf-c071e84310ba" />
 <img width="1917" height="1030" alt="image" src="https://github.com/user-attachments/assets/a41b5b4d-a081-4e3a-b804-11c17ed04150" />
+
+
 ## PIP:
 <img width="1917" height="1165" alt="image" src="https://github.com/user-attachments/assets/f35fd177-bd99-4a05-885f-c6ebd6082b9e" />
 <img width="1891" height="1065" alt="image" src="https://github.com/user-attachments/assets/af00ebe8-83a4-4477-8d1b-5af7417f71a3" />
+
+
 ## PING 5:
 <img width="1917" height="1142" alt="image" src="https://github.com/user-attachments/assets/eb857f9d-7517-4ed1-9dbd-20fd32a1a362" />
 
